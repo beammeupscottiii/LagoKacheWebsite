@@ -709,6 +709,7 @@ section#location {
     gap: 0.5rem;
     font-size: 0.9rem;
     max-width: 300px;
+/*    margin: 8px 0;*/
 }
 
 .hours-list p strong {

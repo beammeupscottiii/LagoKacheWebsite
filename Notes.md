@@ -2,6 +2,9 @@
 #### Restaurant Website
 
 ----------------------------------------------------------------------------------------
+### 10. 09. 2026
+@1545 Changed Restaurant Hours in Footer
+
 ### 03. 30. 2026
 @1215 Added Social Media Buttons to bottom
 
