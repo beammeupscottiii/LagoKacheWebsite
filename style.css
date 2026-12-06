@@ -300,6 +300,7 @@ h2.content-header {
 /* --- Menu Button --- */
 
 section#menu {
+    margin: 128px auto;
 }
 
 
@@ -323,6 +324,16 @@ section#menu a {
     transform: translateX(-50%);*/
 }
 
+section#menu div.wrapper {
+    display: flex;
+    align-items: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+section#menu div.wrapper p {
+    font-family: var(--text-heading);
+}
 
 
 

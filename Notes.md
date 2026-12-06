@@ -2,6 +2,12 @@
 #### Restaurant Website
 
 ----------------------------------------------------------------------------------------
+### 12. 06. 2026
+@0835
+- Added link to external ordering online
+- updated menu prices for catering
+- added two new videos
+
 ### 10. 09. 2026
 @1545 Changed Restaurant Hours in Footer
 
